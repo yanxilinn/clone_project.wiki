@@ -36,7 +36,7 @@
 | name  | string  |  not null |
 | contact  |  string |  not null |
 |  detail |  text |  not null |
-| country  | string  |  not null |
+| state  | string  |  not null |
 |  city | string  |  not null |
 |  trail_id |  integar |  not null, foreign key |
 
