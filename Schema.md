@@ -20,6 +20,14 @@
 | photo_id  | integar  |  not null |
 |  park_id | integar  |  not null, foreign key |
 
+## Reviews
+|  Column | Type  |   |
+|---|---|---|
+|  id | integar  | not null, primary key  |
+|user_id|integar|not null, foreign key|
+|trail_id|integar|not null, foreign key|
+|review|text|not null|
+
 ## Parks
 
 |  Column | Type  |   |
@@ -31,3 +39,14 @@
 | country  | string  |  not null |
 |  city | string  |  not null |
 |  trail_id |  integar |  not null, foreign key |
+
+## Photos
+
+|  Column | Type  |   |
+|---|---|---|
+|  id | integar  | not null, primary key  |
+|trail_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key|
+|photo|string|not null|
+
+
