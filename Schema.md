@@ -46,7 +46,6 @@
 |---|---|---|
 |  id | integar  | not null, primary key  |
 |trail_id|integer|not null, foreign key|
-|user_id|integer|not null, foreign key|
 |photo|string|not null|
 
 
