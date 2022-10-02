@@ -15,7 +15,7 @@
 |  id | integar  | not null, primary key  |
 |  name |  string |  not null |
 |  detail |  text |  not null |
-| country  | string  |  not null |
+| state  | string  |  not null |
 | city  | string  |  not null |
 | photo_id  | integar  |  not null |
 |  park_id | integar  |  not null, foreign key |
