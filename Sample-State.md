@@ -1,6 +1,10 @@
 {
+
 	entities: {
-		users: {},
+
+		users: {
+
+},
 		posts: {}
 	},
 	session: {
