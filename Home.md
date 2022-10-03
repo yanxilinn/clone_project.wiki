@@ -8,6 +8,6 @@ FindTrails is a clone of AllTrails.
 
 [3. Sample State](https://github.com/yanxilinn/clone_project/wiki/Sample-State)
 
-[4. Backend Routes](https://github.com/yanxilinn/clone_project/wiki/_new)
+[4. Backend Routes](https://github.com/yanxilinn/clone_project/wiki/Backend-Routes)
 
 [5. Frontend Routes](https://github.com/yanxilinn/clone_project/wiki/_new)
