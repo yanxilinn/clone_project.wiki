@@ -1,10 +1,32 @@
+## log in 
 + `/`
   + `Splash`
- 
-/login - session from login
-/signup - session from signup
-/feed - chirp feed, homepage
-/users/:userID - user profile
-/chirps/new - create a chirp
-/chirps/:chirpId - chirp show
-/chirps/:chirpId/edit - update a chirp
+  + `Search Bar`
+  + `/login`
+    + `LogInForm`
+  + `/signup`
+    + `SignUpForm`
+## users
++ `/users/:userID`
+  + `UserComponents`
+    + `Email`
+    + `FirstName`
+    + `LastName`
+## trails
++ `/trails/:trailsID`
+  + `Review`
+    + `ReviewIndex`
+  + `TrailDetail`
+    + `TrailState`
+    + `TrailCity`
+  + `TrailPhoto`
+  + `TrailPark`
+## parks
++ `/parks/:parkID`
+  + `ParkDetail`
+    + `ParkContact`
+    + `ParkState`
+    + `ParkCity`
+  + `ParkTrail`
+
+
