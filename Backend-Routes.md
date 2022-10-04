@@ -4,7 +4,6 @@
 ### Users
 * `POST /api/users` - `sign up` 
 * `GET /api/users` - `return the user information`
-* `PATCH /api/users` - `edit users information`
 ### Session
 * `POST /api/session` - `log in and displays homefeed`
 * `DELETE /api/session` - `log out`
