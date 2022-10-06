@@ -1,8 +1,8 @@
 FindTrails, a AllTrails clone, is a web application for lovers of the outdoors that provides access to trails and parks information across the globe. 
 
-## 1. Hosting on Heroku (10/07/2022，1 Day)
+## 1. Hosting on Heroku (10/07/2022，1 day)
 
-## 2. User Authentication (10/08/2022 - 10/10/2022，3 Day)
+## 2. User Authentication (10/08/2022 - 10/10/2022，3 days)
 
 * Users can log in or sign up (Day 2) 
 
@@ -10,7 +10,7 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 * Users can log out after logged in (Day 4)
 
-## 3. Trails Page (10/11/2022 - 10/14/2022，4 Day)
+## 3. Trails Page (10/11/2022 - 10/14/2022，4 days)
 
 * User can view photos of, and share the trail via icon menu displayed underneath trail title (Day 5)
 
@@ -20,13 +20,13 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 * Mini-map will leverage Google Maps API and have zoom in/zoom out functionality (Day 8)
 
-## 4. Reviews (10/15/2022 - 10/16/2022，2 Day)
+## 4. Reviews (10/15/2022 - 10/16/2022，2 days)
 
 * Logged in user can leave review on a specific trail (Day 9)
 
 * Reviews are listed below trails page and sorted by recency (Day 10)
 
-## 5. Parks (10/17/2022 - 10/19/2022，3 Day)
+## 5. Parks (10/17/2022 - 10/19/2022，3 days)
 
 * Users can view park information (Day 11)
 
@@ -34,7 +34,7 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 * User can navigate to trail pages on click (Day 13)
 
-## 6. Search (10/20/2022，1 Day)
+## 6. Search (10/20/2022，1 day)
 
 * Users can search for trails and select a trail to display a trail's page (Day 14)
 
