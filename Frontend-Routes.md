@@ -7,13 +7,13 @@
   + `/signup`
     + `SignUpForm`
 ## users
-+ `/users/:userID`
++ `/users/:userId`
   + `UserComponents`
     + `Email`
     + `FirstName`
     + `LastName`
 ## trails
-+ `/trails/:trailsID`
++ `/trails/:trailsId`
   + `Review`
     + `ReviewIndex`
   + `TrailDetail`
@@ -22,7 +22,7 @@
   + `TrailPhoto`
   + `TrailPark`
 ## parks
-+ `/parks/:parkID`
++ `/parks/:parkId`
   + `ParkDetail`
     + `ParkContact`
     + `ParkState`
