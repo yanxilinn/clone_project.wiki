@@ -32,7 +32,7 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 * Photos and minimap displayed (Day 12)
 
-* User can navifate to trail pages on click (Day 13)
+* User can navigate to trail pages on click (Day 13)
 
 ## 6. Search (10/20/2022，1 Day)
 
