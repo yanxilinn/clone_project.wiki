@@ -1,7 +1,7 @@
 ## log in 
 + `/`
   + `Splash`
-  + `Search Bar`
+  + `SearchBar`
   + `/login`
     + `LogInForm`
   + `/signup`
