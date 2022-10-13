@@ -21,6 +21,8 @@
 |`id `         | integer   | not null, primary key|
 |`t_name`      | string    | not null, indexed    |
 |`length`      | integer   | not null            |
+|`longitude`     | float  | not null            |
+|`latitude`      | float  | not null            |
 |`difficulty_level` | string | not null|
 |`elevation_gain`  | integer| not null|
 |`estimated_time `  | string | not null|
