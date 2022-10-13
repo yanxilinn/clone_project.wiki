@@ -1,6 +1,6 @@
 # Welcome to the FindTrails wiki!
 
-[Live Link](https://git.heroku.com/find-trails.git)
+[Live Link](https://find-trails.herokuapp.com/)
 
 
 FindTrails is a clone of AllTrails.
