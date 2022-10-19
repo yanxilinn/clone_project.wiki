@@ -12,7 +12,7 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 ## 3. Trails Page (10/11/2022 - 10/14/2022，4 days)
 
-* User can view photos of, and share the trail via icon menu displayed underneath trail title (Day 5)
+* User can view photos of trail(Day 5)
 
 * Displays trail information including difficulty level, description, length, elevation & route type attributes (Day 6)
 
@@ -24,7 +24,7 @@ FindTrails, a AllTrails clone, is a web application for lovers of the outdoors t
 
 * Logged in user can leave review on a specific trail (Day 9)
 
-* Reviews are listed below trails page and sorted by recency (Day 10)
+* Reviews are listed below trails page (Day 10)
 
 ## 5. Parks (10/17/2022 - 10/19/2022，3 days)
 
